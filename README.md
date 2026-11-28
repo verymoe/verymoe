@@ -29,9 +29,9 @@ Ciallo～(∠・ω< )⌒★ 你好！我的网名是Shiro，译为白，所以�
 [![编码时长统计](https://github-readme-stats.vercel.app/api/wakatime?username=shiro)]()
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-653%20hrs%2049%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-654%20hrs%2011%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-54%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-54%20hrs%2053%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -74,46 +74,46 @@ Sunday                   22 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Go                       52 mins             ██████████████░░░░░░░░░░░   54.95 % 
-YAML                     15 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
-Markdown                 13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
-Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
-Docker                   4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
+Go                       21 mins             ███████░░░░░░░░░░░░░░░░░░   27.46 % 
+Python                   15 mins             █████░░░░░░░░░░░░░░░░░░░░   19.39 % 
+YAML                     14 mins             █████░░░░░░░░░░░░░░░░░░░░   18.74 % 
+Markdown                 11 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
+Docker                   4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
 
 🔥 Editors: 
-VS Code                  1 hr 35 mins        █████████████████████████   100.00 % 
+VS Code                  1 hr 19 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-ZXHN G7615V2 Telnet      30 mins             ████████░░░░░░░░░░░░░░░░░   32.04 % 
-fast_news_bot            29 mins             ████████░░░░░░░░░░░░░░░░░   30.32 % 
-Unknown Project          20 mins             █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
-email                    12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.73 % 
-new-chat                 3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+fast_news_bot            29 mins             █████████░░░░░░░░░░░░░░░░   36.36 % 
+Unknown Project          16 mins             █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
+fen                      15 mins             █████░░░░░░░░░░░░░░░░░░░░   19.39 % 
+email                    12 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.26 % 
+Medicine Purchase Calcula6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
 
 💻 Operating System: 
-Windows                  1 hr 35 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 19 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 21 mins (85.24%)
+⏱ AI Coding Time: 1 hr 5 mins (82.46%)
 
-✍️ 2,618 lines written by AI, 4 lines written by hand (99.85% AI-written)
+✍️ 2,368 lines written by AI, 4 lines written by hand (99.83% AI-written)
 
-🔤 1,198,596 Input Tokens, 151,625 Output Tokens
+🔤 701,299 Input Tokens, 127,878 Output Tokens
 
-💵 $10.46 Estimated AI Cost This Week
+💵 $8.96 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 17 AI Prompts
+🧠 5 AI Sessions, 15 AI Prompts
 
-GPT                      2,635 lines         █████████████████████████   100.00 % 
+GPT                      2,389 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.85% of written lines came from AI
-📝 Concise Prompter — average 368 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.23% of changed lines were hand-edited
+🤖 AI-Driven — 99.83% of written lines came from AI
+📝 Concise Prompter — average 494 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0.25% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -133,5 +133,5 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/verymoe/verymoe/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 01:34:40 UTC
+ Last Updated on 28/11/2026 23:53:18 UTC
 <!--END_SECTION:waka-->
