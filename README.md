@@ -29,9 +29,9 @@ Ciallo～(∠・ω< )⌒★ 你好！我的网名是Shiro，译为白，所以�
 [![编码时长统计](https://github-readme-stats.vercel.app/api/wakatime?username=shiro)]()
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-654%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-654%20hrs%2021%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-54%20hrs%2053%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-55%20hrs%203%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -74,46 +74,46 @@ Sunday                   22 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Go                       21 mins             ███████░░░░░░░░░░░░░░░░░░   27.46 % 
-Python                   15 mins             █████░░░░░░░░░░░░░░░░░░░░   19.39 % 
-YAML                     14 mins             █████░░░░░░░░░░░░░░░░░░░░   18.74 % 
-Markdown                 11 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
-Docker                   4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
+Go                       25 mins             █████████░░░░░░░░░░░░░░░░   34.09 % 
+Python                   15 mins             █████░░░░░░░░░░░░░░░░░░░░   20.57 % 
+Markdown                 12 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
+TypeScript               5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
+Docker                   4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
 
 🔥 Editors: 
-VS Code                  1 hr 19 mins        █████████████████████████   100.00 % 
+VS Code                  1 hr 15 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-fast_news_bot            29 mins             █████████░░░░░░░░░░░░░░░░   36.36 % 
-Unknown Project          16 mins             █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
-fen                      15 mins             █████░░░░░░░░░░░░░░░░░░░░   19.39 % 
-email                    12 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.26 % 
-Medicine Purchase Calcula6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
+fast_news_bot            29 mins             ██████████░░░░░░░░░░░░░░░   38.58 % 
+email                    21 mins             ███████░░░░░░░░░░░░░░░░░░   28.57 % 
+fen                      15 mins             █████░░░░░░░░░░░░░░░░░░░░   20.57 % 
+Medicine Purchase Calcula6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
+Unknown Project          2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
 
 💻 Operating System: 
-Windows                  1 hr 19 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 15 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 5 mins (82.46%)
+⏱ AI Coding Time: 1 hr 15 mins (99.88%)
 
-✍️ 2,368 lines written by AI, 4 lines written by hand (99.83% AI-written)
+✍️ 2,874 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 701,299 Input Tokens, 127,878 Output Tokens
+🔤 881,232 Input Tokens, 163,204 Output Tokens
 
-💵 $8.96 Estimated AI Cost This Week
+💵 $10.85 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 15 AI Prompts
+🧠 6 AI Sessions, 19 AI Prompts
 
-GPT                      2,389 lines         █████████████████████████   100.00 % 
+GPT                      2,950 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.83% of written lines came from AI
-📝 Concise Prompter — average 494 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 454 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.25% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -133,5 +133,5 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/verymoe/verymoe/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 23:53:18 UTC
+ Last Updated on 30/11/2026 00:37:56 UTC
 <!--END_SECTION:waka-->
