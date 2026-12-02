@@ -47,6 +47,77 @@ Ciallo～(∠・ω< )⌒★ 你好！我的网名是Shiro，译为白，所以�
  > 
 > 🔑 10 Private Repositories 
  > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                38 commits          █████░░░░░░░░░░░░░░░░░░░░   18.72 % 
+🌆 Daytime                70 commits          █████████░░░░░░░░░░░░░░░░   34.48 % 
+🌃 Evening                84 commits          ██████████░░░░░░░░░░░░░░░   41.38 % 
+🌙 Night                  11 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.42 % 
+```
+📅 **I'm Most Productive on Friday** 
+
+```text
+Monday                   35 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
+Tuesday                  26 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.81 % 
+Wednesday                36 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.73 % 
+Thursday                 31 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.27 % 
+Friday                   38 commits          █████░░░░░░░░░░░░░░░░░░░░   18.72 % 
+Saturday                 15 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
+Sunday                   22 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Hong_Kong
+
+💬 Programming Languages: 
+Markdown                 1 hr 14 mins        ████████░░░░░░░░░░░░░░░░░   31.16 % 
+Python                   1 hr 12 mins        ████████░░░░░░░░░░░░░░░░░   30.24 % 
+Go                       1 hr 4 mins         ███████░░░░░░░░░░░░░░░░░░   26.96 % 
+Batchfile                5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.47 % 
+Docker                   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
+
+🔥 Editors: 
+VS Code                  3 hrs 55 mins       █████████████████████████   98.82 % 
+OpenCode                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+
+🐱‍💻 Projects: 
+fast_news_bot            1 hr 2 mins         ███████░░░░░░░░░░░░░░░░░░   26.10 % 
+new-chat                 56 mins             ██████░░░░░░░░░░░░░░░░░░░   23.81 % 
+email                    41 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
+fe                       24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.22 % 
+资料                       18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.93 % 
+
+💻 Operating System: 
+Windows                  3 hrs 58 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 3 hrs 58 mins (99.96%)
+
+✍️ 7,750 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 2,554,604 Input Tokens, 479,381 Output Tokens
+
+💵 $35.76 Estimated AI Cost This Week
+
+🧠 9 AI Sessions, 59 AI Prompts
+
+GPT                      6,654 lines         █████████████████████░░░░   83.78 % 
+DeepSeek                 1,288 lines         ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 285 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
+```
+
 **I Mostly Code in Dart** 
 
 ```text
@@ -64,5 +135,5 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/verymoe/verymoe/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 08:39:52 UTC
+ Last Updated on 02/12/2026 15:15:21 UTC
 <!--END_SECTION:waka-->
