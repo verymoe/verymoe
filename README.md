@@ -74,48 +74,46 @@ Sunday                   22 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    5 hrs 26 mins       ███████████████░░░░░░░░░░   58.89 % 
-Markdown                 1 hr 50 mins        █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
-Go                       41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.49 % 
-Python                   30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
-TypeScript               16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.04 % 
+Other                    5 hrs 26 mins       ███████████████░░░░░░░░░░   61.36 % 
+Markdown                 1 hr 49 mins        █████░░░░░░░░░░░░░░░░░░░░   20.48 % 
+Go                       41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
+TypeScript               16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
+Python                   15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
 
 🔥 Editors: 
-Chrome                   5 hrs 26 mins       ███████████████░░░░░░░░░░   58.86 % 
-Codex Vscode             2 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   21.95 % 
-VS Code                  1 hr 46 mins        █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
+Chrome                   5 hrs 26 mins       ███████████████░░░░░░░░░░   61.33 % 
+Codex Vscode             2 hrs 1 min         ██████░░░░░░░░░░░░░░░░░░░   22.87 % 
+VS Code                  1 hr 24 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
 
 🐱‍💻 Projects: 
-email                    5 hrs 53 mins       ████████████████░░░░░░░░░   63.73 % 
-jxau-project             2 hrs 53 mins       ████████░░░░░░░░░░░░░░░░░   31.29 % 
-fen                      15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
-Medicine Purchase Calcula6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
-Unknown Project          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 % 
+email                    5 hrs 53 mins       █████████████████░░░░░░░░   66.41 % 
+jxau-project             2 hrs 53 mins       ████████░░░░░░░░░░░░░░░░░   32.61 % 
+Unknown Project          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
 
 💻 Operating System: 
-Windows                  9 hrs 15 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 52 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 41 mins (39.82%)
+⏱ AI Coding Time: 3 hrs 18 mins (37.29%)
 
-✍️ 2,662 lines written by AI, 13 lines written by hand (99.51% AI-written)
+✍️ 2,259 lines written by AI, 13 lines written by hand (99.43% AI-written)
 
-🔤 1,859,279 Input Tokens, 331,588 Output Tokens
+🔤 1,667,876 Input Tokens, 303,819 Output Tokens
 
-💵 $24.08 Estimated AI Cost This Week
+💵 $20.15 Estimated AI Cost This Week
 
-🧠 13 AI Sessions, 57 AI Prompts
+🧠 11 AI Sessions, 51 AI Prompts
 
-GPT                      2,921 lines         █████████████████████████   100.00 % 
+GPT                      2,514 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.51% of written lines came from AI
-📄 Detailed Prompter — average 542 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.51% of changed lines were hand-edited
+🤖 AI-Driven — 99.43% of written lines came from AI
+📄 Detailed Prompter — average 571 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.59% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -135,5 +133,5 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/verymoe/verymoe/main/assets/bar_graph.png)
 
 
- Last Updated on 05/12/2026 01:14:05 UTC
+ Last Updated on 06/12/2026 00:26:32 UTC
 <!--END_SECTION:waka-->
