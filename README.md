@@ -29,9 +29,9 @@ Ciallo～(∠・ω< )⌒★ 你好！我的网名是Shiro，译为白，所以�
 [![编码时长统计](https://github-readme-stats.vercel.app/api/wakatime?username=shiro)]()
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-660%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-660%20hrs%2049%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-61%20hrs%2011%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-61%20hrs%2018%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -47,6 +47,78 @@ Ciallo～(∠・ω< )⌒★ 你好！我的网名是Shiro，译为白，所以�
  > 
 > 🔑 10 Private Repositories 
  > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                38 commits          █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
+🌆 Daytime                71 commits          █████████░░░░░░░░░░░░░░░░   34.30 % 
+🌃 Evening                87 commits          ███████████░░░░░░░░░░░░░░   42.03 % 
+🌙 Night                  11 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
+```
+📅 **I'm Most Productive on Friday** 
+
+```text
+Monday                   35 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.91 % 
+Tuesday                  29 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
+Wednesday                36 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
+Thursday                 31 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.98 % 
+Friday                   38 commits          █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
+Saturday                 15 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
+Sunday                   23 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Hong_Kong
+
+💬 Programming Languages: 
+Other                    3 hrs 10 mins       ███████████████░░░░░░░░░░   58.25 % 
+Python                   1 hr 38 mins        ████████░░░░░░░░░░░░░░░░░   30.09 % 
+Markdown                 26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
+Go                       4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+YAML                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+
+🔥 Editors: 
+Chrome                   3 hrs 10 mins       ███████████████░░░░░░░░░░   58.25 % 
+VS Code                  2 hrs 9 mins        ██████████░░░░░░░░░░░░░░░   39.48 % 
+Codex Vscode             7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+
+🐱‍💻 Projects: 
+blog                     3 hrs 12 mins       ███████████████░░░░░░░░░░   58.74 % 
+G7615V2                  2 hrs               █████████░░░░░░░░░░░░░░░░   36.68 % 
+email                    7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+Unknown Project          6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
+air-monitor              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.48 % 
+
+💻 Operating System: 
+Windows                  5 hrs 27 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 2 hrs 11 mins (40.25%)
+
+✍️ 616 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 253,090 Input Tokens, 101,632 Output Tokens
+
+💵 $51.25 Estimated AI Cost This Week
+
+🧠 3 AI Sessions, 19 AI Prompts
+
+GPT                      598 lines           ██████████████████████░░░   88.72 % 
+DeepSeek                 76 lines            ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 178 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🚀 High AI Trust — 0.59% of changed lines were hand-edited
+```
+
 **I Mostly Code in Dart** 
 
 ```text
@@ -64,5 +136,5 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/verymoe/verymoe/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:30:54 UTC
+ Last Updated on 17/12/2026 22:23:22 UTC
 <!--END_SECTION:waka-->
