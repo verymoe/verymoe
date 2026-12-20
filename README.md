@@ -29,9 +29,9 @@ Ciallo～(∠・ω< )⌒★ 你好！我的网名是Shiro，译为白，所以�
 [![编码时长统计](https://github-readme-stats.vercel.app/api/wakatime?username=shiro)]()
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-662%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-662%20hrs%2054%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-63%20hrs%201%20min-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-63%20hrs%2025%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -74,49 +74,49 @@ Sunday                   23 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    4 hrs 29 mins       █████████████░░░░░░░░░░░░   53.61 % 
-Markdown                 1 hr 45 mins        █████░░░░░░░░░░░░░░░░░░░░   20.95 % 
-Python                   1 hr 44 mins        █████░░░░░░░░░░░░░░░░░░░░   20.75 % 
-Java                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
-Go                       4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+Other                    4 hrs 29 mins       █████████████░░░░░░░░░░░░   51.18 % 
+Markdown                 2 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   23.84 % 
+Python                   1 hr 44 mins        █████░░░░░░░░░░░░░░░░░░░░   19.80 % 
+Java                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+Go                       4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
 
 🔥 Editors: 
-Chrome                   4 hrs 27 mins       █████████████░░░░░░░░░░░░   53.22 % 
-VS Code                  2 hrs 4 mins        ██████░░░░░░░░░░░░░░░░░░░   24.85 % 
-Codex Vscode             1 hr 50 mins        █████░░░░░░░░░░░░░░░░░░░░   21.93 % 
+Chrome                   4 hrs 27 mins       █████████████░░░░░░░░░░░░   50.81 % 
+VS Code                  2 hrs 28 mins       ███████░░░░░░░░░░░░░░░░░░   28.26 % 
+Codex Vscode             1 hr 50 mins        █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
 
 🐱‍💻 Projects: 
-blog                     3 hrs 12 mins       ██████████░░░░░░░░░░░░░░░   38.23 % 
-jxau-project             2 hrs 47 mins       ████████░░░░░░░░░░░░░░░░░   33.35 % 
-G7615V2                  2 hrs               ██████░░░░░░░░░░░░░░░░░░░   23.87 % 
-jxau-smart-school        12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
-email                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
+blog                     3 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   36.50 % 
+jxau-project             3 hrs 7 mins        █████████░░░░░░░░░░░░░░░░   35.67 % 
+G7615V2                  2 hrs               ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
+jxau-smart-school        12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+email                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
 
 💻 Operating System: 
-Windows                  8 hrs 22 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 46 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 50 mins (45.8%)
+⏱ AI Coding Time: 4 hrs 14 mins (48.26%)
 
-✍️ 768 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 828 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 968,027 Input Tokens, 189,396 Output Tokens
+🔤 1,042,193 Input Tokens, 215,256 Output Tokens
 
-💵 $80.26 Estimated AI Cost This Week
+💵 $84.98 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 43 AI Prompts
+🧠 5 AI Sessions, 49 AI Prompts
 
-GPT                      750 lines           ███████████████████████░░   90.80 % 
-DeepSeek                 76 lines            ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
+GPT                      810 lines           ███████████████████████░░   91.42 % 
+DeepSeek                 76 lines            ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 81 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 0.48% of changed lines were hand-edited
+📝 Concise Prompter — average 125 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
+🚀 High AI Trust — 0.45% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -136,5 +136,5 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/verymoe/verymoe/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 21:35:54 UTC
+ Last Updated on 20/12/2026 21:51:52 UTC
 <!--END_SECTION:waka-->
