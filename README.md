@@ -29,7 +29,7 @@ Ciallo～(∠・ω< )⌒★ 你好！我的网名是Shiro，译为白，所以�
 [![编码时长统计](https://github-readme-stats.vercel.app/api/wakatime?username=shiro)]()
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-662%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-663%20hrs%202%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-63%20hrs%2025%20mins-blue?style=flat)
 
@@ -74,32 +74,32 @@ Sunday                   23 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    4 hrs 29 mins       █████████████░░░░░░░░░░░░   51.18 % 
-Markdown                 2 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   23.84 % 
-Python                   1 hr 44 mins        █████░░░░░░░░░░░░░░░░░░░░   19.80 % 
-Java                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-Go                       4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
+Other                    4 hrs 29 mins       █████████████░░░░░░░░░░░░   50.46 % 
+Markdown                 2 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   23.51 % 
+Python                   1 hr 44 mins        █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
+Java                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+YAML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
 
 🔥 Editors: 
-Chrome                   4 hrs 27 mins       █████████████░░░░░░░░░░░░   50.81 % 
-VS Code                  2 hrs 28 mins       ███████░░░░░░░░░░░░░░░░░░   28.26 % 
-Codex Vscode             1 hr 50 mins        █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
+Chrome                   4 hrs 27 mins       █████████████░░░░░░░░░░░░   50.10 % 
+VS Code                  2 hrs 36 mins       ███████░░░░░░░░░░░░░░░░░░   29.26 % 
+Codex Vscode             1 hr 50 mins        █████░░░░░░░░░░░░░░░░░░░░   20.64 % 
 
 🐱‍💻 Projects: 
-blog                     3 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   36.50 % 
-jxau-project             3 hrs 7 mins        █████████░░░░░░░░░░░░░░░░   35.67 % 
-G7615V2                  2 hrs               ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
-jxau-smart-school        12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-email                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+blog                     3 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   35.99 % 
+jxau-project             3 hrs 7 mins        █████████░░░░░░░░░░░░░░░░   35.18 % 
+G7615V2                  2 hrs               ██████░░░░░░░░░░░░░░░░░░░   22.47 % 
+jxau-smart-school        12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+Unknown Project          10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
 
 💻 Operating System: 
-Windows                  8 hrs 46 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 54 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 14 mins (48.26%)
+⏱ AI Coding Time: 4 hrs 14 mins (47.59%)
 
 ✍️ 828 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
@@ -136,5 +136,5 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/verymoe/verymoe/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 21:51:52 UTC
+ Last Updated on 22/12/2026 00:57:51 UTC
 <!--END_SECTION:waka-->
