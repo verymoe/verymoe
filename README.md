@@ -74,49 +74,49 @@ Sunday                   23 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    4 hrs 29 mins       █████████████░░░░░░░░░░░░   50.46 % 
-Markdown                 2 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   23.51 % 
-Python                   1 hr 44 mins        █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
-Java                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
-YAML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
+Other                    4 hrs 29 mins       ████████████████░░░░░░░░░   65.62 % 
+Markdown                 1 hr 43 mins        ██████░░░░░░░░░░░░░░░░░░░   25.31 % 
+Java                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+YAML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
+Python                   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
 
 🔥 Editors: 
-Chrome                   4 hrs 27 mins       █████████████░░░░░░░░░░░░   50.10 % 
-VS Code                  2 hrs 36 mins       ███████░░░░░░░░░░░░░░░░░░   29.26 % 
-Codex Vscode             1 hr 50 mins        █████░░░░░░░░░░░░░░░░░░░░   20.64 % 
+Chrome                   4 hrs 27 mins       ████████████████░░░░░░░░░   65.14 % 
+Codex Vscode             1 hr 50 mins        ███████░░░░░░░░░░░░░░░░░░   26.84 % 
+VS Code                  32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
 
 🐱‍💻 Projects: 
-blog                     3 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   35.99 % 
-jxau-project             3 hrs 7 mins        █████████░░░░░░░░░░░░░░░░   35.18 % 
-G7615V2                  2 hrs               ██████░░░░░░░░░░░░░░░░░░░   22.47 % 
-jxau-smart-school        12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
-Unknown Project          10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
+blog                     3 hrs 12 mins       ████████████░░░░░░░░░░░░░   46.80 % 
+jxau-project             3 hrs 7 mins        ███████████░░░░░░░░░░░░░░   45.74 % 
+jxau-smart-school        12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+email                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
+Unknown Project          7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
 
 💻 Operating System: 
-Windows                  8 hrs 54 mins       █████████████████████████   100.00 % 
+Windows                  6 hrs 50 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 14 mins (47.59%)
+⏱ AI Coding Time: 2 hrs 14 mins (32.66%)
 
-✍️ 828 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 449 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 1,042,193 Input Tokens, 215,256 Output Tokens
+🔤 905,197 Input Tokens, 139,694 Output Tokens
 
-💵 $84.98 Estimated AI Cost This Week
+💵 $71.30 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 49 AI Prompts
+🧠 4 AI Sessions, 34 AI Prompts
 
-GPT                      810 lines           ███████████████████████░░   91.42 % 
-DeepSeek                 76 lines            ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
+GPT                      431 lines           █████████████████████░░░░   85.01 % 
+DeepSeek                 76 lines            ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 125 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 0.45% of changed lines were hand-edited
+📝 Concise Prompter — average 124 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 0.2% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -136,5 +136,5 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/verymoe/verymoe/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 00:57:51 UTC
+ Last Updated on 22/12/2026 23:27:46 UTC
 <!--END_SECTION:waka-->
