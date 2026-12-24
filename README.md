@@ -74,49 +74,48 @@ Sunday                   23 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Markdown                 1 hr 43 mins        ████████████░░░░░░░░░░░░░   46.39 % 
-Other                    1 hr 18 mins        █████████░░░░░░░░░░░░░░░░   35.50 % 
-Java                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
-YAML                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
-Python                   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+Markdown                 1 hr 43 mins        ████████████░░░░░░░░░░░░░   47.99 % 
+Other                    1 hr 18 mins        █████████░░░░░░░░░░░░░░░░   36.73 % 
+Java                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
+YAML                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
+Python                   5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
 
 🔥 Editors: 
-Codex Vscode             1 hr 50 mins        ████████████░░░░░░░░░░░░░   49.59 % 
-Chrome                   1 hr 16 mins        █████████░░░░░░░░░░░░░░░░   34.63 % 
-VS Code                  35 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.78 % 
+Codex Vscode             1 hr 42 mins        ████████████░░░░░░░░░░░░░   47.85 % 
+Chrome                   1 hr 16 mins        █████████░░░░░░░░░░░░░░░░   35.82 % 
+VS Code                  35 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.33 % 
 
 🐱‍💻 Projects: 
-jxau-project             3 hrs 7 mins        █████████████████████░░░░   84.52 % 
-jxau-smart-school        12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
-Unknown Project          11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
-email                    7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
-agent-workspace          3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+jxau-project             3 hrs 7 mins        ██████████████████████░░░   87.45 % 
+jxau-smart-school        12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
+Unknown Project          11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
+agent-workspace          3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 
 💻 Operating System: 
-Windows                  3 hrs 42 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 34 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 14 mins (60.35%)
+⏱ AI Coding Time: 2 hrs 6 mins (58.98%)
 
-✍️ 449 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 431 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 905,197 Input Tokens, 139,694 Output Tokens
+🔤 872,686 Input Tokens, 127,178 Output Tokens
 
-💵 $71.30 Estimated AI Cost This Week
+💵 $34.14 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 34 AI Prompts
+🧠 3 AI Sessions, 32 AI Prompts
 
-GPT                      431 lines           █████████████████████░░░░   85.01 % 
-DeepSeek                 76 lines            ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
+GPT                      431 lines           █████████████████████████   100.00 % 
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 124 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 1.17% of changed lines were hand-edited
+📝 Concise Prompter — average 129 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
+🚀 High AI Trust — 1.37% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
@@ -136,5 +135,5 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/verymoe/verymoe/main/assets/bar_graph.png)
 
 
- Last Updated on 23/12/2026 23:24:15 UTC
+ Last Updated on 24/12/2026 23:10:41 UTC
 <!--END_SECTION:waka-->
