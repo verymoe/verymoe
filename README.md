@@ -47,6 +47,52 @@ Ciallo～(∠・ω< )⌒★ 你好！我的网名是Shiro，译为白，所以�
  > 
 > 🔑 10 Private Repositories 
  > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                38 commits          █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
+🌆 Daytime                71 commits          █████████░░░░░░░░░░░░░░░░   34.30 % 
+🌃 Evening                87 commits          ███████████░░░░░░░░░░░░░░   42.03 % 
+🌙 Night                  11 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
+```
+📅 **I'm Most Productive on Friday** 
+
+```text
+Monday                   35 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.91 % 
+Tuesday                  29 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
+Wednesday                36 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
+Thursday                 31 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.98 % 
+Friday                   38 commits          █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
+Saturday                 15 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
+Sunday                   23 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Hong_Kong
+
+💬 Programming Languages: 
+YAML                     11 mins             █████████████████████████   98.05 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+
+🔥 Editors: 
+VS Code                  11 mins             █████████████████████████   100.00 % 
+
+🐱‍💻 Projects: 
+Unknown Project          11 mins             █████████████████████████   100.00 % 
+
+💻 Operating System: 
+Windows                  11 mins             █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
 **I Mostly Code in Dart** 
 
 ```text
@@ -64,5 +110,5 @@ Vue                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/verymoe/verymoe/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 22:16:28 UTC
+ Last Updated on 27/12/2026 22:35:16 UTC
 <!--END_SECTION:waka-->
